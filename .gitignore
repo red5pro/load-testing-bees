@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+*.pem
+*.key
+*.mp4
+*.flv
+*.mkv
+*.webm
+*.opus
+*.ogg
+*.wav
